@@ -1,0 +1,36 @@
+# From Seed to Smoke · opening edit workflow
+
+This is a repeatable post-production workflow. It is separate from the public field-film preview and does not publish the episode, its raw footage, voice takes, music stems, or production records.
+
+## 1. Lock the cut sheet before rendering
+
+Keep previous cuts intact. Give each revision its own shot and cut sheet with an output frame range, source range, angle, action cue, music/room cue and evidence status for every shot. Use a 30 fps clock with exclusive out points. Review the new sheet before compiling.
+
+### Current opening direction · cut sheet for review
+
+| Output at 30 fps | Picture and geometry | Cut and sound |
+| --- | --- | --- |
+| 00:00:00–00:03:27 | 90° bench detail: use the last clear motion of the matchbox. No simulated shake. | Start on the actual movement and use its own mic. Cut on the last visible shake, before the hand comes back with the towel. |
+| 00:03:27–00:07:21 | Heart-Shaped Lunchbox. Real tight glide into the label. | Hard cut out of the box; bench tone bridges. Start the approved bed gently. |
+| 00:07:21–00:11:15 | Godfather OG. Near-overhead drift; the name stays clear. | Cut after the first name has read cleanly for at least three seconds. |
+| 00:11:15–00:15:09 | Bubble’s Blueberry F4. Lower oblique reveal; preserve the pack art. | Cut as the prior motion settles; no whip or overlay that covers its label. |
+| 00:15:09–00:19:03 | Ice Cream Truffle. Tight lateral pass; stop before the pack drifts out. | Land the label early so it has at least three seconds on screen. |
+| 00:19:03–00:22:27 | Murder Biscuits. Tight lateral pass from the opposite side. | Match the position of the name to the prior shot; cut after the read. |
+| 00:22:27–00:26:21 | Baked Bomb. Oblique glide with room around the last pack. | Match the same pack into the first frame of the group reveal. |
+| 00:26:21–00:33:03 | Actual wider move opening out to the complete bench, then a brief settle. | Let the bed breathe across the single wide reveal. No speech over the individual passes. |
+| 00:33:03 | First spoken line, from the original horizontal phone take. | First line only after the sweep. Start on sync face; duck the bed, don't paste unrelated speech over moving lips. |
+
+Each individual pass is 114 frames / 3.8 seconds. The next towel footage stays in the later chapter, not the opening. Cut within the shots as needed to find readable handles; flag any shot that cannot give three readable seconds rather than freezing it or inventing footage. Align music accents only where they support the exact approved picture timing.
+
+## 2. Media and finish
+
+1. Confirm the actual end of the box action and inspect the next frames for the first visible towel. Log source provenance, direction and label identity local to the production.
+2. Preserve real room tone under the seam; treat the box sound with light rumble cleanup, not a replacement effect. Bring the existing approved track in after the box. When the line arrives, use its original sync audio and leave headroom before mixing.
+3. Build a 16:9 finish from the camera originals. Normalize mixed HLG and SDR material to consistent Rec.709 before creative grading. Neutralize color casts locally, protect white label detail, and use restrained noise reduction or sharpening. Do not change or invent text.
+4. Test a 2:1 crop against the entire sequence, especially the six-wide, before adopting it. If labels, packs or hands are trimmed, keep 16:9. Evaluate 4K output only against an original-frame comparison; upscaling is not recovered detail.
+5. Keep a clean full-width master and make a phone review copy with H.264, AAC, 48 kHz audio and fast start. Record final frame count, first line timestamp, and which source supplied each shot.
+6. Watch the entire export sequentially and check every boundary with sound. Confirm no towel before the pack sequence, equal pack time, all six readable in the reveal, speech after the sweep, no clipped words, and no exposed private screens. Compare both crop options before delivery.
+
+## 3. Iterate without losing prior decisions
+
+Record revision, the exact change requested, affected shot IDs, verified sources, audio and framing checks, and result. Reuse approved modules without silently reusing rejected cuts. Use a new review checkpoint for changed timing, crops or narration. Only promote after approval; keep the public preview untouched unless release is separately requested.
