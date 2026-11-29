@@ -6,7 +6,7 @@ This is a repeatable post-production workflow. It is separate from the public fi
 
 Keep previous cuts intact. Give each revision its own shot and cut sheet with an output frame range, source range, angle, action cue, music/room cue and evidence status for every shot. Use a 30 fps clock with exclusive out points. Review the new sheet before compiling.
 
-### Current opening direction · cut sheet for review
+### Alternate opening · matchbox and packet sweep
 
 | Output at 30 fps | Picture and geometry | Cut and sound |
 | --- | --- | --- |
@@ -34,3 +34,18 @@ Each individual pass is 114 frames / 3.8 seconds. The next towel footage stays i
 ## 3. Iterate without losing prior decisions
 
 Record revision, the exact change requested, affected shot IDs, verified sources, audio and framing checks, and result. Reuse approved modules without silently reusing rejected cuts. Use a new review checkpoint for changed timing, crops or narration. Only promote after approval; keep the public preview untouched unless release is separately requested.
+
+## 4. Reference run: labeled bench and seed selection
+
+**Current benchmark.** On November 29, 2026, the director rated this the strongest workflow run so far. It surpassed the prior passes in the director’s review and is the high-water mark for what this workflow has demonstrated. This is a creative review judgment, not a timed speed test or a statistical ranking.
+
+| Check | Verified in this run |
+| --- | --- |
+| Story | All six packs and matching labels are visible from frame one. The founder’s own memo leads from the wide bench to the physical labels, then into the real browsing footage. The two relevant listing fields fill the frame when named. |
+| Sound | Cleaned the start of the original read and kept it continuous. Bench air and the approved score support the voice. Decoded the exported audio and confirmed the clip ends at the sentence break. |
+| Picture | Fit mixed 4K and HD camera sources to one canvas before cropping. Framed the portrait screen capture without stretching it, then enlarged the real fields. Checked the beginning, middle and end of each shot. |
+| Deliverable | Private 18.23-second review MP4, 547 frames at 30 fps, 1920×960, H.264/AAC fast start. Decoded end to end; physical iPhone playback was not independently verified. No media or private source records were published. |
+
+**Repeat the method:** Cut the spoken line first and put the visual change on the word that earns it. Use the wide shot to orient the viewer, the close shot to show the physical detail, and a tight source crop to make evidence readable. If a crop fails, fix and re-encode only the shots that need it. Keep voice, score and room tone separate so adjoining review sections can be assembled without an audible dip.
+
+Edit and verification: **dot**.
