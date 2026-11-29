@@ -52,8 +52,10 @@ Edit and verification: **dot**.
 
 ## 5. Fresh-picture gate for adjoining sections
 
-The Section 03 review exposed a continuity mistake: the narration advanced, but the picture leaned on familiar catalog, lineup, and packet coverage. A different crop or timestamp can still read as the same shot. The replacement remains pending creative approval.
+The Section 03 review exposed a continuity mistake: the narration advanced, but the picture leaned on familiar catalog, lineup, and packet coverage. A different crop or timestamp can still read as the same shot. The revised cut was rendered after three separate creative checkpoints: transition timing, readable label reveal, and the final hold.
 
 1. Before rendering, compare the incoming section with the approved neighboring cuts at every narration cue. Log source, range, subject, angle, and what new information the viewer sees. Keep an intentional callback only if it changes the meaning; do not count it as fresh coverage.
 2. Where a cue has no usable new footage, propose one clearly marked illustration or a specific pickup. Keep illustrations distinct from evidence: do not fabricate a listing, number, label, or proof. Prefer footage of actual actions over repeated stills of objects.
 3. For a picture-only revision, lock the dialogue and overall timing. Replace only the affected shots, compare representative frames side by side with the previous section, and verify the exported audio and seam. A change that merely looks different in the timeline does not pass this check.
+
+**Verified picture-only revision:** Import only the picture from an illustration preview that already contains a reference mix. Keep the approved shot single-use, align the new hand and label actions to the spoken cues, and copy the original section audio without remixing. The 23.2-second review master decoded at 696 frames; the first 180 matched the approved illustration frame for frame, and the decoded audio matched the earlier section exactly. This is a technical verification, not release approval.
