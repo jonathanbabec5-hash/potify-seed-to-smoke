@@ -59,3 +59,31 @@ The Section 03 review exposed a continuity mistake: the narration advanced, but 
 3. For a picture-only revision, lock the dialogue and overall timing. Replace only the affected shots, compare representative frames side by side with the previous section, and verify the exported audio and seam. A change that merely looks different in the timeline does not pass this check.
 
 **Verified picture-only revision:** Import only the picture from an illustration preview that already contains a reference mix. Keep the approved shot single-use, align the new hand and label actions to the spoken cues, and copy the original section audio without remixing. The 23.2-second review master decoded at 696 frames; the first 180 matched the approved illustration frame for frame, and the decoded audio matched the earlier section exactly. This is a technical verification, not release approval.
+
+## 6. Tied benchmark: “Somebody Else’s Flower,” revised Section 03
+
+The director rated this run tied with the labeled-bench opening for the strongest editorial pass to date. The improvement was not a faster render. The camera answered the dialogue with new action: a print leaves frame, a real hand enters after a pause, a pack turns just as it is named, and a loose label lands on the joke setup.
+
+| Output time (exclusive out) | Decision to reproduce |
+| --- | --- |
+| 0:00–0:06.00 (0–180) | Use the approved photo reveal exactly once. Start with moving archive macro, pull back to the print on the actual bench view, then drop and clear the paper. Mark it as an illustration rather than a result or claim. Take picture only. |
+| 0:06.00–0:10.07 (180–302) | Cut from the cleared frame to receipt-free bench footage. Give the workspace half a second before the hand enters. |
+| 0:10.07–0:18.40 (302–552) | Begin the real pickup on “which breeder.” Time the turn so the breeder and strain face the camera on “which pack,” then hold the readable view for at least three seconds. This pack illustrates identification; it is not presented as proof of the cycle lineup. |
+| 0:18.40–0:23.20 (552–696) | Keep the pack and the actual strip in the same overhead frame. Line up the landing with “paperwork” and let the joke resolve in that frame, with about 0.75 seconds of breathing room. No zoom or added effect. |
+
+### Replay with authorized footage
+
+Use [the runnable Python recipe](section-03/render.py) with Python 3.10+ and FFmpeg/FFprobe with libx264. Private media is not in this repo; an agent needs the four local inputs or must adapt the shot ranges, crop, and source rotation to fresh footage. This script assembles the approved reveal; it does not recreate that animation from scratch. For a new reveal, anchor it to the real bench reference, lock camera perspective and the contact shadow, and approve it separately before inserting it once.
+
+```sh
+python3 docs/workflows/section-03/render.py \
+  --reveal approved-reveal.mp4 \
+  --bench original-bench.mp4 \
+  --overhead original-overhead.mov \
+  --locked-mix prior-section.mp4 \
+  --output section-03-review.mp4
+```
+
+For another section: pin the source memo boundaries first; plan against the spoken words; let the director answer each of the three creative questions separately before rendering; check the new shots against adjoining sections for visual repeats; and confirm the export decodes, the cue frames land, and the audio is unchanged wherever a revision is picture-only. For this replay the 696-frame export fully decoded, the approved opening 180 frames and decoded AAC matched exactly, and the re-encoded remaining shots were visually consistent but not claimed bit-identical. No private media was uploaded.
+
+Edit and verification: **dot**.
