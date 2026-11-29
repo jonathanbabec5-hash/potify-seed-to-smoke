@@ -87,3 +87,9 @@ python3 docs/workflows/section-03/render.py \
 For another section: pin the source memo boundaries first; plan against the spoken words; let the director answer each of the three creative questions separately before rendering; check the new shots against adjoining sections for visual repeats; and confirm the export decodes, the cue frames land, and the audio is unchanged wherever a revision is picture-only. For this replay the 696-frame export fully decoded, the approved opening 180 frames and decoded AAC matched exactly, and the re-encoded remaining shots were visually consistent but not claimed bit-identical. No private media was uploaded.
 
 Edit and verification: **dot**.
+
+## 7. Repeat run: Section 04
+
+Keep the three reviews separate: placement of the strongest new visual, confirmation of what the source actually shows, and the timing of the final hold. Document a recollection as a recollection; use packaging as context, not proof of how an item was obtained. In this run, five shots covered a locked 720-frame narration window. The tray entered on the spoken cue, the last new shot held across the punchline, and no receipt, new sound effect, or repeated illustration was used.
+
+**Add a decoded-audio peak check.** A safe peak in the work mix can still overshoot after AAC encoding. Check the decoded review file; when necessary, use a small local peak limit rather than remixing the segment. Recheck the result against the intended mix and the adjacent cut. This review decoded completely and passed the section-boundary comparison; it is not a public release.
