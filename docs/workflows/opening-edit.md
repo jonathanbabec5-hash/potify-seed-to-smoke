@@ -49,3 +49,11 @@ Record revision, the exact change requested, affected shot IDs, verified sources
 **Repeat the method:** Cut the spoken line first and put the visual change on the word that earns it. Use the wide shot to orient the viewer, the close shot to show the physical detail, and a tight source crop to make evidence readable. If a crop fails, fix and re-encode only the shots that need it. Keep voice, score and room tone separate so adjoining review sections can be assembled without an audible dip.
 
 Edit and verification: **dot**.
+
+## 5. Fresh-picture gate for adjoining sections
+
+The Section 03 review exposed a continuity mistake: the narration advanced, but the picture leaned on familiar catalog, lineup, and packet coverage. A different crop or timestamp can still read as the same shot. The replacement remains pending creative approval.
+
+1. Before rendering, compare the incoming section with the approved neighboring cuts at every narration cue. Log source, range, subject, angle, and what new information the viewer sees. Keep an intentional callback only if it changes the meaning; do not count it as fresh coverage.
+2. Where a cue has no usable new footage, propose one clearly marked illustration or a specific pickup. Keep illustrations distinct from evidence: do not fabricate a listing, number, label, or proof. Prefer footage of actual actions over repeated stills of objects.
+3. For a picture-only revision, lock the dialogue and overall timing. Replace only the affected shots, compare representative frames side by side with the previous section, and verify the exported audio and seam. A change that merely looks different in the timeline does not pass this check.
