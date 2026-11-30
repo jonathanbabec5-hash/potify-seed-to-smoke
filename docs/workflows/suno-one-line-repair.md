@@ -2,13 +2,13 @@
 
 **Benchmarked by the director:** The lead performance is the reason to keep this take. The backing harmonies are close to the edge of gospel, but they stay. The requested edit is one word: “I check the **pot** before the coffee” becomes “I check the **charts** before the coffee.”
 
-**Status:** The selected 3:06 take exists and the director praised its lead. Suno’s Replace Section editor was opened on that exact recording. Its default range did not contain the line, and the sung line’s exact range and a corrected render are not yet verified. The original is untouched.
+**Status:** The selected 3:06 take exists and the director praised its lead. Suno’s Replace Section editor was opened on that exact recording. The default range did not contain the line. Selecting the original lyric in the desktop Song Editor resolved it to 00:20.27–00:22.58. The legacy editor enforced a three-second minimum; 00:20.27–00:23.27 highlighted the target line without highlighting the next line. One localized submission produced two three-second previews. Their sung wording and joins have not been auditioned, no preview has been applied to a full song, and the original is untouched.
 
 ## What the team did
 
 1. **Built from references, not a genre label alone.** The arrangement brief used the close acoustic-soul opening of the Grow Room version of *The Soil Remembers* and the answering chorus and live-bass pocket of *Sittin’ Back*. It asked for an original English topline, not a copied melody.
 2. **Kept prompt revision separate from audio repair.** The early lyric pass used **Reuse Prompt** to load the actual lyrics and style, change flagged lines, and generate alternate takes. That is useful before the singer is chosen. It does not preserve the performance.
-3. **Switched to a local edit after the director picked the take.** Once the lead and harmonies are approved, lock the source recording. In **Edit → Replace Section**, locate the sung line from the real waveform and playback, then select the shortest usable range. Never submit the default range or infer timing from the lyric sheet.
+3. **Switched to a local edit after the director picked the take.** Once the lead and harmonies are approved, lock the source recording. In **Edit → Replace Section**, locate the sung line from the real waveform and playback, then select the shortest usable range. Record whether you verified timing by lyric alignment, audition, or both; text and timestamps do not prove the sung result. Never submit the default range or infer timing from the lyric sheet.
 4. **Render once and compare before handing it off.** Preserve the source; submit one local test using available credits only. Confirm the new word is actually sung, check both joins for timing, tone and artifacts, then A/B the following phrase and the first backing-vocal entry. If the voice or arrangement drifts, keep the original. An unverified alternate is not a finished edit.
 
 [Reuse Prompt](https://help.suno.com/en/articles/2417409) · [Replace Section](https://help.suno.com/en/articles/3271873)
