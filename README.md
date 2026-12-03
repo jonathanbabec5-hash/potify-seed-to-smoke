@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A viewer | [Preview the film locally](#setup-and-usage) | Watch the public preview and check its captions. |
+| A viewer | [Watch the hosted field film](https://potify-first-cycle.wile-e-coyot.chatgpt.site/universe/#seed-to-smoke) | Open the 15-second film, then follow its closing cue to Field Card 01. |
 | A caption editor | [Read the timed captions](public/film/field-note.vtt) | Suggest a timestamped correction using a public cue. |
 | A reader | [Explore the First Cycle edition](https://github.com/jonathanbabec5-hash/potify-first-cycle-public-edition) | Find the related book and recording. |
 
