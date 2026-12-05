@@ -2,6 +2,8 @@
 
 One place for the gear shown in *From Seed to Smoke* and the recordkeeping system behind the bench.
 
+[Start with the first 30 items](FIRST-30.md): use what you own, shop direct when needed, and see which bigger items we’re evaluating.
+
 | Item | What it does | Link and status |
 | --- | --- | --- |
 | Brother P-touch label maker | Prints clean, readable batch IDs. The older machine in the footage appears to be a PT-D400-series unit; the precise package is unconfirmed. | [Brother PT-D410, the current replacement](https://www.brother-usa.com/p/label-makers/PTD410). Standard retail link; no commission is active. |
