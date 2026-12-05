@@ -7,7 +7,7 @@ Start with what you already own. This is the master checklist for the episode ge
 | # | Item | Where it fits | Route | What to check or skip |
 | --- | --- | --- | --- | --- |
 | 1 | Bounty Select-A-Size paper towels, original white | Bench | Use | Owner-confirmed thick, perforated half-sheet style. Use what you have, or [buy the 2-roll pack at Walmart](https://www.walmart.com/ip/930791050). Retail link, no commission. |
-| 2 | Clean sealable bags | Bench | Use | Reuse clean bags if they seal and are in good shape. |
+| 2 | Sandwich-size zip-top bags | Bench | Use | Size confirmed by the owner; exact brand unverified. Use clean bags you already have, or see this [basic 50-count retail option](https://www.walmart.com/ip/11047064). No commission. |
 | 3 | Lidded organizer box | Bench | Use | Use a clean box you can label; no specialty box needed. |
 | 4 | Baster or small squeeze bottle | Bench | Use | Use a clean one you already have. |
 | 5 | Small starter cups | Bench | Use | Use suitable cups already on hand; no brand needed. |
