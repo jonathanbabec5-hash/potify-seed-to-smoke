@@ -10,6 +10,6 @@ One place for the gear shown in *From Seed to Smoke* and the recordkeeping syste
 
 **Try it with what you have:** Give each group a short ID. Put that exact ID on its label and in your notes. When you do something or notice a change, write the date, the ID, and one plain sentence. A marker and a notebook are enough.
 
-[Episode gear segment](EPISODE-SEGMENT.md) · [Launch checklist](LAUNCH.md) · [Bench Log listing draft](LISTING.md)
+[Episode gear segment](EPISODE-SEGMENT.md) · [Launch checklist](LAUNCH.md) · [Bench Log listing draft](LISTING.md) · [Gear research register](GEAR-REGISTER.md)
 
 Seed → Soil → Solana 🚀
