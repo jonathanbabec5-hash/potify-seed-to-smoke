@@ -5,6 +5,7 @@
 | If you are… | Start here | Try this |
 | --- | --- | --- |
 | A viewer | [Watch the hosted field film](https://potify-first-cycle.wile-e-coyot.chatgpt.site/universe/#seed-to-smoke) | Open the 15-second film, then follow its closing cue to Field Card 01. |
+| A viewer looking for the bench setup | [Gear & Bench Log](docs/gear-and-bench-log/) | See the label maker, compatible tape and a free recordkeeping tip. |
 | A caption editor | [Read the timed captions](public/film/field-note.vtt) | Suggest a timestamped correction using a public cue. |
 | A reader | [Explore the First Cycle edition](https://github.com/jonathanbabec5-hash/potify-first-cycle-public-edition) | Find the related book and recording. |
 
